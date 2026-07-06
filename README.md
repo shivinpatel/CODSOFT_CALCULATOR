@@ -29,6 +29,9 @@ Calculator/
 │── script.js
 │── README.md
 ```
+## 🌐 Live Demo
+
+https://shivinpatel.github.io/CODSOFT_CALCULATOR/
 
 ## 📁 GitHub Repository
 
